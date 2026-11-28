@@ -51,7 +51,7 @@ The full design is still evolving. Here's what's planned:
 ### Sketch plan
 An early (not final) design of the tile system:
 
-![DigDown sketch plan](Dig Down Sketch Plan.drawio.png)
+![DigDown sketch plan](Dig%20Down%20Sketch%20Plan.drawio.png)
 
 ---
 
